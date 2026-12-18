@@ -12,16 +12,16 @@ A responsive profile card built with HTML, CSS and JavaScript. It features an an
 ## Screenshots
 
 ### Light Mode
-![Light Mode]("C:\Users\Dell\OneDrive\Pictures\Screenshots 1\Screenshot 2026-12-18 223127.png")
+![Light Mode](screenshots/light-mode.png)
 
 ### Dark Mode
-![Dark Mode]("C:\Users\Dell\OneDrive\Pictures\Screenshots 1\Screenshot 2026-12-18 223142.png")
+![Dark Mode](screenshots/dark-mode.png)
 
 ### Copy Email
-![Copy Email]("C:\Users\Dell\OneDrive\Pictures\Screenshots 1\Screenshot 2026-12-18 223225.png")
+![Copy Email](screenshots/copy-email.png)
 
 ### Skill Hover
-![Skill Hover]("C:\Users\Dell\OneDrive\Pictures\Screenshots 1\Screenshot 2026-12-18 223207.png")
+![Skill Hover](screenshots/skill-hover.png)
 
 ## Run Locally
 
